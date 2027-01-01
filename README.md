@@ -15,8 +15,8 @@ MediaPortal 1.39, x86 and x64.
 
 | Item | Value |
 |---|---|
-| Version | 2.8.1.999 (port) |
-| Package | `BlackGlassHD-2.8.1.999-MP139.mpe1`, 75,433,968 bytes, 2,167 files |
+| Version | 2.8.2.0 (port) |
+| Package | `BlackGlassHD-2.8.2.0-MP139.mpe1`, 75,434,373 bytes, 2,167 files |
 | Resolution | 1920x1080 original layout |
 | Static audit | 388 XML files, 0 parse errors, 0 missing includes |
 | Client test | x64 and x86: `Main: Skin is Black Glass HD using theme Skin default`; Basic Home renders the original dark tile wall with clock/date and selected `My TV` label |
